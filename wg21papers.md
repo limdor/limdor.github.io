@@ -9,7 +9,8 @@ This is the list of papers to improve C++ that I am interested in and I track th
 | Paper | Authors | Github Issue | Status |
 | --- | --- | --- | --- |
 | [Thread attributes](https://wg21.link/p2019) | Corentin Jabot | [Issue](https://wg21.link/p2019/github) | R7 with prposed SG16 changes approved by LEWG and forwarded to LWG. |
-| [Adding an Undefined Behavior and IFNDR Annex](https://wg21.link/p3075) |  Shafik Yaghmour | [Issue](https://wg21.link/p3075/github) | Superseded by P3596. |
+| [A more composable `from_chars`](https://wg21.link/p2584) | Corentin Jabot | [Issue](https://wg21.link/p2584/github) | General direction was supported by LEWG in 2022. No new revision was created since then. |
+| [Adding an Undefined Behavior and IFNDR Annex](https://wg21.link/p3075) | Shafik Yaghmour | [Issue](https://wg21.link/p3075/github) | Superseded by P3596. |
 | [Core safety profiles for C++26](https://wg21.link/p3081) | Herb Sutter | [Issue](https://wg21.link/p3081/github) | Consensus against inclusion for C++26 but in favor for a whitepaper. Abondoned according the author. |
 | [A framework for systematically addressing undefined behaviour in the C++ Standard](https://wg21.link/p3100) | Timus Doumler<br>Joshua Berne | [Issue](https://wg21.link/p3100/github) | R5 version needs to be updated and presented again in EWG for a case-by-case wording review. |
 | [Controlling Contract-Assertion Properties](https://wg21.link/p3400) | Joshua Berne | [Issue](https://wg21.link/p3400/github) | R1 seen in SG21. R3 to be seen by EWG. |
