@@ -17,10 +17,10 @@ This is the list of active papers to improve C++ that I am interested in and I t
 
 | Paper | Authors | Github Issue | Status |
 | --- | --- | --- | --- |
-| [A more composable `from_chars`](https://wg21.link/p2584) | Corentin Jabot | [Issue](https://wg21.link/p2584/github) | General direction was supported by LEWG in 2022. No new revision was created since then. |
-| [A framework for systematically addressing undefined behaviour in the C++ Standard](https://wg21.link/p3100) | Timus Doumler<br>Joshua Berne | [Issue](https://wg21.link/p3100/github) | R5 version needs to be updated and presented again in EWG for a case-by-case wording review. |
-| [Controlling Contract-Assertion Properties](https://wg21.link/p3400) | Joshua Berne | [Issue](https://wg21.link/p3400/github) | R1 seen in SG21. R3 to be seen by EWG. |
-| [Profile invalidation - eliminating dangling pointers](https://wg21.link/p3446) | Bjarne Stroustrup | [Issue](https://wg21.link/p3446/github) | Seen by SG23 in Wroclaw. |
+| [A more composable `from_chars`](https://wg21.link/p2584) | Corentin Jabot | [Issue](https://wg21.link/p2584/github) | General direction was supported by LEWG in 2022. No new revision since then. |
+| [A framework for systematically addressing undefined behaviour in the C++ Standard](https://wg21.link/p3100) | Timus Doumler<br>Joshua Berne | [Issue](https://wg21.link/p3100/github) | Case-by-case wording review has been done in several telecons. |
+| [Controlling Contract-Assertion Properties](https://wg21.link/p3400) | Joshua Berne | [Issue](https://wg21.link/p3400/github) | R3 was seen by EWG and encouraged more work and approved direction. EWG also asked to be seen by LEWG. |
+| [Profile invalidation - eliminating dangling pointers](https://wg21.link/p3446) | Bjarne Stroustrup | [Issue](https://wg21.link/p3446/github) | Seen by SG23 in Wroclaw. No new revision since then. |
 | [You shall not pass char* - Safety concerns working with unbounded null-terminated strings](https://wg21.link/p3566) | Marco Foco<br>Joshua Krieghauser<br>Alexey Shevlyakov<br>Giuseppe D'Angelo | [Issue](https://wg21.link/p3566/github) | R0 was seen by SG23 and forwarded to LEWG. R1 was seen by LEWG and requested further work. SG16 also wants to see the paper. |
 | [C++ Profiles: The Framework](https://wg21.link/p3589) | Gabriel Dos Rios | [Issue](https://wg21.link/p3589/github) | R2 version seen in EWG and encouraged more work. |
 | [Making Safe C++ happen](https://wg21.link/p3700) | Peter Bindels | [Issue](https://wg21.link/p3700/github) | More worked was encouraged after seeing R0 in SG23 and EWG. |
@@ -45,6 +45,7 @@ This is the list of papers to improve C++ that I was interested in, I was tracki
 | --- | --- | --- | --- |
 | [Thread attributes](https://wg21.link/p2019) | Corentin Jabot | [Issue](https://wg21.link/p2019/github) | R7 with prposed SG16 changes approved by LEWG and forwarded to LWG. Approved for C++29. |
 | [Undefined Behavior and IFNDR Annexes](https://wg21.link/p3596) | Joshua Berne<br>Timur Doumler<br>Jens Maurer<br>Shafik Yaghmour | [Issue](https://wg21.link/p3596/github) | It is in CWG. Approved for C++29. |
+| [Addenda to the Undefined Behavior and IFNDR Annexes](https://wg21.link/p4284) | Joshua Berne | [Issue](https://wg21.link/p4284/github) | Approved for C++29. |
 
 ## Inactive papers
 
