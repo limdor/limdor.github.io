@@ -21,7 +21,6 @@ This is the list of active papers to improve C++ that I am interested in and I t
 | [A framework for systematically addressing undefined behaviour in the C++ Standard](https://wg21.link/p3100) | Timus Doumler<br>Joshua Berne | [Issue](https://wg21.link/p3100/github) | R5 version needs to be updated and presented again in EWG for a case-by-case wording review. |
 | [Controlling Contract-Assertion Properties](https://wg21.link/p3400) | Joshua Berne | [Issue](https://wg21.link/p3400/github) | R1 seen in SG21. R3 to be seen by EWG. |
 | [Profile invalidation - eliminating dangling pointers](https://wg21.link/p3446) | Bjarne Stroustrup | [Issue](https://wg21.link/p3446/github) | Seen by SG23 in Wroclaw. |
-| [A Safety Profile Verifying Initialization](https://wg21.link/p3402) | Marc-André Laverdière<br>Christopher Lapkowski<br>Charles-Henri Gros | [Issue](https://wg21.link/p3402/github) | R3 seen in SG23 and polled to forward it to EWG. |
 | [You shall not pass char* - Safety concerns working with unbounded null-terminated strings](https://wg21.link/p3566) | Marco Foco<br>Joshua Krieghauser<br>Alexey Shevlyakov<br>Giuseppe D'Angelo | [Issue](https://wg21.link/p3566/github) | R0 was seen by SG23 and forwarded to LEWG. R1 was seen by LEWG and requested further work. SG16 also wants to see the paper. |
 | [C++ Profiles: The Framework](https://wg21.link/p3589) | Gabriel Dos Rios | [Issue](https://wg21.link/p3589/github) | R2 version seen in EWG and encouraged more work. |
 | [Making Safe C++ happen](https://wg21.link/p3700) | Peter Bindels | [Issue](https://wg21.link/p3700/github) | More worked was encouraged after seeing R0 in SG23 and EWG. |
@@ -29,6 +28,8 @@ This is the list of active papers to improve C++ that I am interested in and I t
 | [Subsetting](https://wg21.link/p3716) | Peter Bindels | [Issue](https://wg21.link/p3716/github) | More worked was encouraged after seeing R0 in SG23. |
 | [A type-safety profile](https://wg21.link/p3984) | Bjarne Stroustrup | [Issue](https://wg21.link/p3984/github) | R0 was seen and SG23 and polled showing support. |
 | [A proposed plan for profiles in C++](https://wg21.link/p4186) | Peter Bindels | [Issue](https://github.com/cplusplus/papers/issues/2742) | |
+| [An initialization profile](https://wg21.link/p4222) | Bjarne Stroustrup | [Issue](https://wg21.link/p4222/github) | R0 was seen and SG23 and encouraged more work. |
+| [Proposed wording for the initialization profile](https://wg21.link/p4416) | Michael Wong<br>Bjarne Stroustrup | [Issue](https://wg21.link/p4416/github) | To be seen by SG23, not yet scheduled. |
 
 ## Approved papers
 
@@ -60,6 +61,7 @@ This is the list of inactive papers to improve C++ that I was interested in and 
 | [Adding an Undefined Behavior and IFNDR Annex](https://wg21.link/p3075) | Shafik Yaghmour | [Issue](https://wg21.link/p3075/github) | Superseded by P3596 that was approved for C++29. |
 | [Core safety profiles for C++26](https://wg21.link/p3081) | Herb Sutter | [Issue](https://wg21.link/p3081/github) | Consensus against inclusion for C++26 but in favor for a whitepaper. Abandoned according the author. |
 | [A framework for Profiles development](https://wg21.link/p3274) | Bjarne Stroustrup | [Issue](https://wg21.link/p3274/github) | R0 was seen in SG23. GitHub issue is closed. |
+| [A Safety Profile Verifying Initialization](https://wg21.link/p3402) | Marc-André Laverdière<br>Christopher Lapkowski<br>Charles-Henri Gros | [Issue](https://wg21.link/p3402/github) | R3 seen in SG23 and polled to forward it to EWG. Superseded by P4222 and P4416. |
 | [Strategy for removing safety-related UB by default](https://wg21.link/p3436) | Herb Sutter | [Issue](https://wg21.link/p3436/github) | Seen by SG23 in Wroclaw. Superseded by P3656. |
 | [Profiles syntax](https://wg21.link/p3447) | Bjarne Stroustrup | [Issue](https://wg21.link/p3447/github) | SG23 liked the syntax. GitHub issue is closed. |
 | [Stop the Bleeding but, First, Do No Harm](https://wg21.link/p3498) | Gabriel Dos Reis<br>Thomas Wise<br>Zachary Henkel | [Issue](https://wg21.link/p3498/github) | Informational only. GitHub issue is closed. |
