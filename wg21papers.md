@@ -13,6 +13,7 @@ This is the list of active papers to improve C++ that I am involved as an author
 | [is_*_type should imply is_type](https://wg21.link/p3781) | Xavier Bonaventura | [Issue](https://wg21.link/p3781/github) | Discussed in [SG20 Telecon on October 2025](https://github.com/cplusplus/papers/issues/2391#issuecomment-3488201783). Rejected for C++26 by [LEWG in Kona meeting](https://github.com/cplusplus/nbballot/issues/760#issuecomment-3707439116). To be discussed on [LEWG telecon on January 12th](https://github.com/cplusplus/LEWG/wiki/2027-Telecons). |
 | [cstring_view](https://wg21.link/p3655) | Peter Bindels<br>Hana Dusíková<br>Jeremy Rifkin<br>Marco Foco<br>Alexey Shevlyakov<br>Thomas Köppe<br>Xavier Bonaventura | [Issue](https://wg21.link/p3655/github) | Multiple direction polls taken. To be seen again by LEWG, not scheduled yet. |
 | [Stopping the train as the least bad option](https://wg21.link/p4478) | Xavier Bonaventura | [Issue](https://wg21.link/p4478/github) | Informational only. |
+| [Add `std::span<char>` overload to `to_chars`](https://isocpp.org/files/papers/P4532R0.html) | Xavier Bonaventura | No GitHub issue yet. | Not yet published, it will be available in the January mailing. |
 
 This is the list of active papers to improve C++ that I am interested in and I track their status closely:
 
